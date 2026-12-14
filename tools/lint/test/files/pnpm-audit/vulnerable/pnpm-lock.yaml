@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       fast-uri:
-        specifier: 3.1.4
-        version: 3.1.4
+        specifier: 3.1.9
+        version: 3.1.9
 
 packages:
 
-  fast-uri@3.1.4:
-    resolution: {integrity: sha512-8JnbkQ4juDyvYs4mgFGQqg4yCYtFDtUtmp2QIQq11ZZe5CFQ5wcqm1rqDgAh/QdMySuBnPzMUiJUNZG5N/AiQw==}
+  fast-uri@3.1.9:
+    resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
 
 snapshots:
 
-  fast-uri@3.1.4: {}
+  fast-uri@3.1.9: {}
